@@ -1,0 +1,25 @@
+.page-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 18px 48px rgba(28, 45, 76, 0.12);
+}
+
+.calculator-title {
+  margin: 0 0 20px;
+  color: #172033;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}

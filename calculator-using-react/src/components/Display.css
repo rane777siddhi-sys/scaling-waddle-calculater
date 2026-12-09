@@ -1,0 +1,30 @@
+.display {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 96px;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f3f6fb;
+  text-align: right;
+}
+
+.display-history {
+  min-height: 22px;
+  overflow: hidden;
+  color: #738096;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.display-value {
+  overflow: hidden;
+  color: #172033;
+  font-size: 32px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

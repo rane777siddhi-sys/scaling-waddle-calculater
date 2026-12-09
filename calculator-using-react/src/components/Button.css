@@ -1,0 +1,31 @@
+.calculator-button {
+  min-height: 56px;
+  border: 0;
+  border-radius: 10px;
+  background: #edf1f7;
+  color: #172033;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.button-control {
+  background: #e4eaf3;
+  color: #43516a;
+  font-size: 15px;
+}
+
+.button-operator {
+  background: #e8efff;
+  color: #315bb5;
+}
+
+.button-equals {
+  grid-row: span 2;
+  background: #3568d4;
+  color: #ffffff;
+}
+
+.button-zero {
+  grid-column: span 2;
+}
